@@ -28,3 +28,9 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Application architecture
+- Keep fictional fixtures isolated from server adapters; failures never fall back to demo data, to preserve financial provenance.
+- Financial replies use deterministic read-only tools and preserve original currency and period; unsupported requests fail explicitly rather than inventing facts.
+- Server-only Plaid queries require authenticated caller identity plus an exact configured owner match; tokens never enter client code.
+- MCP is a remote diagnostic client, not an authored server; protocol tests never imply a completed financial mapping.
