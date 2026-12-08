@@ -1,0 +1,184 @@
+[
+  {
+    "id": "conta-1",
+    "name": "Plaid Checking",
+    "type": "depository",
+    "subtype": "checking",
+    "balances": {
+      "available": 100,
+      "current": 110,
+      "iso_currency_code": "USD",
+      "limit": null,
+      "unofficial_currency_code": null
+    }
+  },
+  {
+    "id": "conta-2",
+    "name": "Plaid Saving",
+    "type": "depository",
+    "subtype": "savings",
+    "balances": {
+      "available": 200,
+      "current": 210,
+      "iso_currency_code": "USD",
+      "limit": null,
+      "unofficial_currency_code": null
+    }
+  },
+  {
+    "id": "conta-3",
+    "name": "Plaid CD",
+    "type": "depository",
+    "subtype": "cd",
+    "balances": {
+      "available": null,
+      "current": 1000,
+      "iso_currency_code": "USD",
+      "limit": null,
+      "unofficial_currency_code": null
+    }
+  },
+  {
+    "id": "conta-4",
+    "name": "Plaid Credit Card",
+    "type": "credit",
+    "subtype": "credit card",
+    "balances": {
+      "available": null,
+      "current": 410,
+      "iso_currency_code": "USD",
+      "limit": 2000,
+      "unofficial_currency_code": null
+    }
+  },
+  {
+    "id": "conta-5",
+    "name": "Plaid Money Market",
+    "type": "depository",
+    "subtype": "money market",
+    "balances": {
+      "available": 43200,
+      "current": 43200,
+      "iso_currency_code": "USD",
+      "limit": null,
+      "unofficial_currency_code": null
+    }
+  },
+  {
+    "id": "conta-6",
+    "name": "Plaid IRA",
+    "type": "investment",
+    "subtype": "ira",
+    "balances": {
+      "available": null,
+      "current": 320.76,
+      "iso_currency_code": "USD",
+      "limit": null,
+      "unofficial_currency_code": null
+    }
+  },
+  {
+    "id": "conta-7",
+    "name": "Plaid 401k",
+    "type": "investment",
+    "subtype": "401k",
+    "balances": {
+      "available": null,
+      "current": 23631.9805,
+      "iso_currency_code": "USD",
+      "limit": null,
+      "unofficial_currency_code": null
+    }
+  },
+  {
+    "id": "conta-8",
+    "name": "Plaid Student Loan",
+    "type": "loan",
+    "subtype": "student",
+    "balances": {
+      "available": null,
+      "current": 65262,
+      "iso_currency_code": "USD",
+      "limit": null,
+      "unofficial_currency_code": null
+    }
+  },
+  {
+    "id": "conta-9",
+    "name": "Plaid Mortgage",
+    "type": "loan",
+    "subtype": "mortgage",
+    "balances": {
+      "available": null,
+      "current": 56302.06,
+      "iso_currency_code": "USD",
+      "limit": null,
+      "unofficial_currency_code": null
+    }
+  },
+  {
+    "id": "conta-10",
+    "name": "Plaid HSA",
+    "type": "depository",
+    "subtype": "hsa",
+    "balances": {
+      "available": 6009,
+      "current": 6009,
+      "iso_currency_code": "USD",
+      "limit": null,
+      "unofficial_currency_code": null
+    }
+  },
+  {
+    "id": "conta-11",
+    "name": "Plaid Cash Management",
+    "type": "depository",
+    "subtype": "cash management",
+    "balances": {
+      "available": 12060,
+      "current": 12060,
+      "iso_currency_code": "USD",
+      "limit": null,
+      "unofficial_currency_code": null
+    }
+  },
+  {
+    "id": "conta-12",
+    "name": "Plaid Auto Loan",
+    "type": "loan",
+    "subtype": "auto",
+    "balances": {
+      "available": null,
+      "current": 23211.33,
+      "iso_currency_code": "USD",
+      "limit": null,
+      "unofficial_currency_code": null
+    }
+  },
+  {
+    "id": "conta-13",
+    "name": "Plaid Home Equity Line of Credit",
+    "type": "loan",
+    "subtype": "home equity",
+    "balances": {
+      "available": 47647.5,
+      "current": 13500.5,
+      "iso_currency_code": "USD",
+      "limit": 61148,
+      "unofficial_currency_code": null
+    }
+  },
+  {
+    "id": "conta-14",
+    "name": "Plaid Business Credit Card",
+    "type": "credit",
+    "subtype": "credit card",
+    "balances": {
+      "available": 4980,
+      "current": 5020,
+      "iso_currency_code": "USD",
+      "limit": 10000,
+      "unofficial_currency_code": null
+    }
+  }
+]

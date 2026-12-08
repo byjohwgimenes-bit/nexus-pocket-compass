@@ -1,0 +1,502 @@
+[
+  {
+    "id": "transacao-1",
+    "accountId": "conta-1",
+    "date": "2026-12-07",
+    "name": "McDonald's",
+    "amount": 12,
+    "currency": "USD",
+    "category": "FOOD_AND_DRINK",
+    "pending": false
+  },
+  {
+    "id": "transacao-2",
+    "accountId": "conta-1",
+    "date": "2026-12-07",
+    "name": "Starbucks",
+    "amount": 4.33,
+    "currency": "USD",
+    "category": "FOOD_AND_DRINK",
+    "pending": false
+  },
+  {
+    "id": "transacao-3",
+    "accountId": "conta-1",
+    "date": "2026-12-06",
+    "name": "SparkFun",
+    "amount": 89.4,
+    "currency": "USD",
+    "category": "GENERAL_MERCHANDISE",
+    "pending": false
+  },
+  {
+    "id": "transacao-4",
+    "accountId": "conta-1",
+    "date": "2026-11-23",
+    "name": "Uber 072515 SF**POOL**",
+    "amount": 6.33,
+    "currency": "USD",
+    "category": "TRANSPORTATION",
+    "pending": false
+  },
+  {
+    "id": "transacao-5",
+    "accountId": "conta-1",
+    "date": "2026-11-10",
+    "name": "Uber 063015 SF**POOL**",
+    "amount": 5.4,
+    "currency": "USD",
+    "category": "TRANSPORTATION",
+    "pending": false
+  },
+  {
+    "id": "transacao-6",
+    "accountId": "conta-1",
+    "date": "2026-11-08",
+    "name": "United Airlines",
+    "amount": -500,
+    "currency": "USD",
+    "category": "TRAVEL",
+    "pending": false
+  },
+  {
+    "id": "transacao-7",
+    "accountId": "conta-1",
+    "date": "2026-11-07",
+    "name": "McDonald's",
+    "amount": 12,
+    "currency": "USD",
+    "category": "FOOD_AND_DRINK",
+    "pending": false
+  },
+  {
+    "id": "transacao-8",
+    "accountId": "conta-1",
+    "date": "2026-11-07",
+    "name": "Starbucks",
+    "amount": 4.33,
+    "currency": "USD",
+    "category": "FOOD_AND_DRINK",
+    "pending": false
+  },
+  {
+    "id": "transacao-9",
+    "accountId": "conta-2",
+    "date": "2026-12-05",
+    "name": "INTRST PYMNT",
+    "amount": -4.22,
+    "currency": "USD",
+    "category": "TRANSFER_IN",
+    "pending": false
+  },
+  {
+    "id": "transacao-10",
+    "accountId": "conta-2",
+    "date": "2026-11-10",
+    "name": "CREDIT CARD 3333 PAYMENT *//",
+    "amount": 25,
+    "currency": "USD",
+    "category": "LOAN_PAYMENTS",
+    "pending": false
+  },
+  {
+    "id": "transacao-11",
+    "accountId": "conta-3",
+    "date": "2026-11-09",
+    "name": "CD DEPOSIT .INITIAL.",
+    "amount": 1000,
+    "currency": "USD",
+    "category": "TRANSFER_OUT",
+    "pending": false
+  },
+  {
+    "id": "transacao-12",
+    "accountId": "conta-4",
+    "date": "2026-11-25",
+    "name": "United Airlines",
+    "amount": 500,
+    "currency": "USD",
+    "category": "TRAVEL",
+    "pending": false
+  },
+  {
+    "id": "transacao-13",
+    "accountId": "conta-4",
+    "date": "2026-11-20",
+    "name": "Tectra Inc",
+    "amount": 500,
+    "currency": "USD",
+    "category": "RENT_AND_UTILITIES",
+    "pending": false
+  },
+  {
+    "id": "transacao-14",
+    "accountId": "conta-4",
+    "date": "2026-11-19",
+    "name": "Madison Bicycle Shop",
+    "amount": 500,
+    "currency": "USD",
+    "category": "TRANSPORTATION",
+    "pending": false
+  },
+  {
+    "id": "transacao-15",
+    "accountId": "conta-4",
+    "date": "2026-11-19",
+    "name": "KFC",
+    "amount": 500,
+    "currency": "USD",
+    "category": "FOOD_AND_DRINK",
+    "pending": false
+  },
+  {
+    "id": "transacao-16",
+    "accountId": "conta-4",
+    "date": "2026-11-19",
+    "name": "AUTOMATIC PAYMENT - THANK",
+    "amount": 2078.5,
+    "currency": "USD",
+    "category": "LOAN_PAYMENTS",
+    "pending": false
+  },
+  {
+    "id": "transacao-17",
+    "accountId": "conta-4",
+    "date": "2026-11-08",
+    "name": "Touchstone Climbing",
+    "amount": 78.5,
+    "currency": "USD",
+    "category": "PERSONAL_CARE",
+    "pending": false
+  },
+  {
+    "id": "transacao-18",
+    "accountId": "conta-5",
+    "date": "2026-11-09",
+    "name": "ACH Electronic CreditGUSTO PAY 123456",
+    "amount": 5850,
+    "currency": "USD",
+    "category": "TRANSFER_OUT",
+    "pending": false
+  },
+  {
+    "id": "transacao-19",
+    "accountId": "conta-1",
+    "date": "2026-11-06",
+    "name": "SparkFun",
+    "amount": 89.4,
+    "currency": "USD",
+    "category": "GENERAL_MERCHANDISE",
+    "pending": false
+  },
+  {
+    "id": "transacao-20",
+    "accountId": "conta-1",
+    "date": "2026-10-24",
+    "name": "Uber 072515 SF**POOL**",
+    "amount": 6.33,
+    "currency": "USD",
+    "category": "TRANSPORTATION",
+    "pending": false
+  },
+  {
+    "id": "transacao-21",
+    "accountId": "conta-1",
+    "date": "2026-10-11",
+    "name": "Uber 063015 SF**POOL**",
+    "amount": 5.4,
+    "currency": "USD",
+    "category": "TRANSPORTATION",
+    "pending": false
+  },
+  {
+    "id": "transacao-22",
+    "accountId": "conta-1",
+    "date": "2026-10-09",
+    "name": "United Airlines",
+    "amount": -500,
+    "currency": "USD",
+    "category": "TRAVEL",
+    "pending": false
+  },
+  {
+    "id": "transacao-23",
+    "accountId": "conta-1",
+    "date": "2026-10-08",
+    "name": "McDonald's",
+    "amount": 12,
+    "currency": "USD",
+    "category": "FOOD_AND_DRINK",
+    "pending": false
+  },
+  {
+    "id": "transacao-24",
+    "accountId": "conta-1",
+    "date": "2026-10-08",
+    "name": "Starbucks",
+    "amount": 4.33,
+    "currency": "USD",
+    "category": "FOOD_AND_DRINK",
+    "pending": false
+  },
+  {
+    "id": "transacao-25",
+    "accountId": "conta-1",
+    "date": "2026-10-07",
+    "name": "SparkFun",
+    "amount": 89.4,
+    "currency": "USD",
+    "category": "GENERAL_MERCHANDISE",
+    "pending": false
+  },
+  {
+    "id": "transacao-26",
+    "accountId": "conta-1",
+    "date": "2026-09-24",
+    "name": "Uber 072515 SF**POOL**",
+    "amount": 6.33,
+    "currency": "USD",
+    "category": "TRANSPORTATION",
+    "pending": false
+  },
+  {
+    "id": "transacao-27",
+    "accountId": "conta-1",
+    "date": "2026-09-11",
+    "name": "Uber 063015 SF**POOL**",
+    "amount": 5.4,
+    "currency": "USD",
+    "category": "TRANSPORTATION",
+    "pending": false
+  },
+  {
+    "id": "transacao-28",
+    "accountId": "conta-1",
+    "date": "2026-09-09",
+    "name": "United Airlines",
+    "amount": -500,
+    "currency": "USD",
+    "category": "TRAVEL",
+    "pending": false
+  },
+  {
+    "id": "transacao-29",
+    "accountId": "conta-1",
+    "date": "2026-09-08",
+    "name": "McDonald's",
+    "amount": 12,
+    "currency": "USD",
+    "category": "FOOD_AND_DRINK",
+    "pending": false
+  },
+  {
+    "id": "transacao-30",
+    "accountId": "conta-1",
+    "date": "2026-09-08",
+    "name": "Starbucks",
+    "amount": 4.33,
+    "currency": "USD",
+    "category": "FOOD_AND_DRINK",
+    "pending": false
+  },
+  {
+    "id": "transacao-31",
+    "accountId": "conta-2",
+    "date": "2026-11-05",
+    "name": "INTRST PYMNT",
+    "amount": -4.22,
+    "currency": "USD",
+    "category": "TRANSFER_IN",
+    "pending": false
+  },
+  {
+    "id": "transacao-32",
+    "accountId": "conta-2",
+    "date": "2026-10-11",
+    "name": "CREDIT CARD 3333 PAYMENT *//",
+    "amount": 25,
+    "currency": "USD",
+    "category": "LOAN_PAYMENTS",
+    "pending": false
+  },
+  {
+    "id": "transacao-33",
+    "accountId": "conta-2",
+    "date": "2026-10-06",
+    "name": "INTRST PYMNT",
+    "amount": -4.22,
+    "currency": "USD",
+    "category": "TRANSFER_IN",
+    "pending": false
+  },
+  {
+    "id": "transacao-34",
+    "accountId": "conta-2",
+    "date": "2026-09-11",
+    "name": "CREDIT CARD 3333 PAYMENT *//",
+    "amount": 25,
+    "currency": "USD",
+    "category": "LOAN_PAYMENTS",
+    "pending": false
+  },
+  {
+    "id": "transacao-35",
+    "accountId": "conta-3",
+    "date": "2026-10-10",
+    "name": "CD DEPOSIT .INITIAL.",
+    "amount": 1000,
+    "currency": "USD",
+    "category": "TRANSFER_OUT",
+    "pending": false
+  },
+  {
+    "id": "transacao-36",
+    "accountId": "conta-3",
+    "date": "2026-09-10",
+    "name": "CD DEPOSIT .INITIAL.",
+    "amount": 1000,
+    "currency": "USD",
+    "category": "TRANSFER_OUT",
+    "pending": false
+  },
+  {
+    "id": "transacao-37",
+    "accountId": "conta-4",
+    "date": "2026-10-26",
+    "name": "United Airlines",
+    "amount": 500,
+    "currency": "USD",
+    "category": "TRAVEL",
+    "pending": false
+  },
+  {
+    "id": "transacao-38",
+    "accountId": "conta-4",
+    "date": "2026-10-21",
+    "name": "Tectra Inc",
+    "amount": 500,
+    "currency": "USD",
+    "category": "RENT_AND_UTILITIES",
+    "pending": false
+  },
+  {
+    "id": "transacao-39",
+    "accountId": "conta-4",
+    "date": "2026-10-20",
+    "name": "Madison Bicycle Shop",
+    "amount": 500,
+    "currency": "USD",
+    "category": "TRANSPORTATION",
+    "pending": false
+  },
+  {
+    "id": "transacao-40",
+    "accountId": "conta-4",
+    "date": "2026-10-20",
+    "name": "KFC",
+    "amount": 500,
+    "currency": "USD",
+    "category": "FOOD_AND_DRINK",
+    "pending": false
+  },
+  {
+    "id": "transacao-41",
+    "accountId": "conta-4",
+    "date": "2026-10-20",
+    "name": "AUTOMATIC PAYMENT - THANK",
+    "amount": 2078.5,
+    "currency": "USD",
+    "category": "LOAN_PAYMENTS",
+    "pending": false
+  },
+  {
+    "id": "transacao-42",
+    "accountId": "conta-4",
+    "date": "2026-10-09",
+    "name": "Touchstone Climbing",
+    "amount": 78.5,
+    "currency": "USD",
+    "category": "PERSONAL_CARE",
+    "pending": false
+  },
+  {
+    "id": "transacao-43",
+    "accountId": "conta-4",
+    "date": "2026-09-26",
+    "name": "United Airlines",
+    "amount": 500,
+    "currency": "USD",
+    "category": "TRAVEL",
+    "pending": false
+  },
+  {
+    "id": "transacao-44",
+    "accountId": "conta-4",
+    "date": "2026-09-21",
+    "name": "Tectra Inc",
+    "amount": 500,
+    "currency": "USD",
+    "category": "RENT_AND_UTILITIES",
+    "pending": false
+  },
+  {
+    "id": "transacao-45",
+    "accountId": "conta-4",
+    "date": "2026-09-20",
+    "name": "Madison Bicycle Shop",
+    "amount": 500,
+    "currency": "USD",
+    "category": "TRANSPORTATION",
+    "pending": false
+  },
+  {
+    "id": "transacao-46",
+    "accountId": "conta-4",
+    "date": "2026-09-20",
+    "name": "KFC",
+    "amount": 500,
+    "currency": "USD",
+    "category": "FOOD_AND_DRINK",
+    "pending": false
+  },
+  {
+    "id": "transacao-47",
+    "accountId": "conta-4",
+    "date": "2026-09-20",
+    "name": "AUTOMATIC PAYMENT - THANK",
+    "amount": 2078.5,
+    "currency": "USD",
+    "category": "LOAN_PAYMENTS",
+    "pending": false
+  },
+  {
+    "id": "transacao-48",
+    "accountId": "conta-4",
+    "date": "2026-09-09",
+    "name": "Touchstone Climbing",
+    "amount": 78.5,
+    "currency": "USD",
+    "category": "PERSONAL_CARE",
+    "pending": false
+  },
+  {
+    "id": "transacao-49",
+    "accountId": "conta-5",
+    "date": "2026-10-10",
+    "name": "ACH Electronic CreditGUSTO PAY 123456",
+    "amount": 5850,
+    "currency": "USD",
+    "category": "TRANSFER_OUT",
+    "pending": false
+  },
+  {
+    "id": "transacao-50",
+    "accountId": "conta-5",
+    "date": "2026-09-10",
+    "name": "ACH Electronic CreditGUSTO PAY 123456",
+    "amount": 5850,
+    "currency": "USD",
+    "category": "TRANSFER_OUT",
+    "pending": false
+  }
+]
