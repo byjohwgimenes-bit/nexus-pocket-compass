@@ -1,5 +1,5 @@
 import { createFileRoute } from '@tanstack/react-router';
-import { queryOptions, useSuspenseQuery } from '@tanstack/react-query';
+import { queryOptions, useQuery } from '@tanstack/react-query';
 import { useServerFn } from '@tanstack/react-start';
 import { useEffect, useEffectEvent, useRef, useState } from 'react';
 import { LayoutDashboard, Sparkles, Wallet, ArrowLeftRight, CreditCard, Network, Settings2, ChevronRight, ChevronDown, CalendarDays, ShieldCheck, GraduationCap, UserRound, Menu, X, ArrowUpRight, ArrowDownLeft, Eye, EyeOff, FlaskConical, RefreshCw, CircleHelp, LockKeyhole, LoaderCircle } from 'lucide-react';
@@ -15,9 +15,9 @@ import { importedSnapshot } from '@/lib/finance/imported';
 import { accountGroup, accountGroupLabels, filterTransactions, money, periodLabel, totals } from '@/lib/finance/logic';
 import { getIntegrationStatus, querySandbox } from '@/lib/finance/finance.functions';
 import { importedSource, type Mode, type Snapshot } from '@/lib/finance/types';
+const unavailableIntegrations = { plaidConfigured: false, mcpConfigured: false };
 const integrationOptions = queryOptions({ queryKey: ['integration-status'], queryFn: ()=>getIntegrationStatus(), staleTime: 30000 });
 export const Route = createFileRoute('/')({
-  loader: ({context})=>context.queryClient.ensureQueryData(integrationOptions),
   head: ()=>({meta:[{title:'Nexus Bank AI | Seu assistente financeiro educacional'},{name:'description',content:'Explore contas, saldos e movimentações com o Nexus Bank AI. Banco fictício educacional, demonstração identificada e consultas somente leitura ao Plaid Sandbox.'},{property:'og:title',content:'Nexus Bank AI — Finanças com clareza'},{property:'og:description',content:'Assistente financeiro educacional em português, com fontes explícitas, demonstração separada e consultas seguras.'},{property:'og:type',content:'website'},{name:'twitter:card',content:'summary_large_image'}]}),
   component: NexusApp,
 });
@@ -30,7 +30,7 @@ function modePeriod(mode: Mode) {
   return { start: new Date(Date.now() - 29 * 86400000).toISOString().slice(0, 10), end: new Date().toISOString().slice(0, 10) };
 }
 function NexusApp(){
-  const {data:status}=useSuspenseQuery(integrationOptions);const query=useServerFn(querySandbox);
+  const {data:status=unavailableIntegrations}=useQuery(integrationOptions);const query=useServerFn(querySandbox);
   const [view,setView]=useState<View>('dashboard');const [mode,setMode]=useState<Mode>('imported');const [liveSnapshot,setLiveSnapshot]=useState<Snapshot|null>(null);const [loading,setLoading]=useState(false);const [error,setError]=useState('');const [hidden,setHidden]=useState(false);const [mobileOpen,setMobileOpen]=useState(false);
   const [currency,setCurrency]=useState('USD');const [search,setSearch]=useState('');const [direction,setDirection]=useState('all');const [account,setAccount]=useState('all');const [start,setStart]=useState(importedSnapshot.period.start);const [end,setEnd]=useState(importedSnapshot.period.end);const [periodOpen,setPeriodOpen]=useState(false);
   const requestId = useRef(0);

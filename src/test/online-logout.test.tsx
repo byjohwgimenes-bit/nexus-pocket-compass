@@ -5,8 +5,13 @@ import { afterEach, describe, expect, it, vi } from "vitest";
 import { Route } from "@/routes/index";
 import type { Snapshot } from "@/lib/finance/types";
 
-const { querySandbox, signOut, authListeners, session } = vi.hoisted(() => ({
+const { querySandbox, signOut, authListeners, session, useIntegrationStatus } = vi.hoisted(() => ({
   querySandbox: vi.fn(),
+  useIntegrationStatus: vi.fn(
+    (): { data?: { plaidConfigured: boolean; mcpConfigured: boolean } } => ({
+      data: { plaidConfigured: true, mcpConfigured: false },
+    }),
+  ),
   signOut: vi.fn(),
   authListeners: new Set<(event: AuthChangeEvent, session: Session | null) => void>(),
   session: { user: { id: "test-owner" } } as Session,
@@ -33,7 +38,7 @@ vi.mock("@/lib/finance/finance.functions", () => ({
 }));
 vi.mock("@tanstack/react-query", () => ({
   queryOptions: (options: unknown) => options,
-  useSuspenseQuery: () => ({ data: { plaidConfigured: true, mcpConfigured: false } }),
+  useQuery: useIntegrationStatus,
 }));
 vi.mock("@/components/nexus/charts", () => ({
   FlowChart: () => null,
@@ -169,4 +174,15 @@ describe("Dados financeiros após o logout", () => {
     expect(screen.getByText("Últimas movimentações")).toBeVisible();
     expect(querySandbox).not.toHaveBeenCalled();
   });
+});
+
+it("mantém os modos locais disponíveis quando o status da integração não é carregado", () => {
+  useIntegrationStatus.mockReturnValue({});
+  const App = Route.options.component!;
+  render(<App />);
+  expect(screen.getByText("Últimas movimentações")).toBeVisible();
+  fireEvent.change(screen.getByLabelText("Fonte dos dados"), { target: { value: "demo" } });
+  expect(screen.getByLabelText("Fonte dos dados")).toHaveValue("demo");
+  expect(screen.getByText("Últimas movimentações")).toBeVisible();
+  expect(querySandbox).not.toHaveBeenCalled();
 });

@@ -8,20 +8,23 @@
 // hosting already compresses at the edge.
 // You can pass additional config via defineConfig({ vite: { ... }, etc... }) if needed.
 import { defineConfig } from "@lovable.dev/vite-tanstack-config";
-import { normalizePublicCloudEnv } from "./build-config/public-env";
+import { withPublicCloudFallback } from "./build-config/public-env";
 
 export default defineConfig({
   vite: {
-    plugins: [{
-      name: "nexus-public-cloud-env-reads",
-      enforce: "pre",
-      apply: "build",
-      transform(code, id) {
-        if (!id.split("?")[0]?.endsWith("/src/integrations/supabase/client.ts")) return;
-        const transformed = normalizePublicCloudEnv(code);
-        return transformed === code ? undefined : { code: transformed, map: null };
+    plugins: [
+      {
+        name: "nexus-public-cloud-config",
+        enforce: "pre",
+        transform(code, id) {
+          const path = id.split("?")[0];
+          const client = path?.endsWith("/src/integrations/supabase/client.ts") ?? false;
+          if (!client && !path?.endsWith("/src/integrations/supabase/auth-middleware.ts")) return;
+          const transformed = withPublicCloudFallback(code, client);
+          return transformed === code ? undefined : { code: transformed, map: null };
+        },
       },
-    }],
+    ],
   },
   tanstackStart: {
     // Redirect TanStack Start's bundled server entry to src/server.ts (our SSR error wrapper).
