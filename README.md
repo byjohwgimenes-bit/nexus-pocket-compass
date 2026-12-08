@@ -13,7 +13,7 @@
 ![Plaid Sandbox](https://img.shields.io/badge/Plaid-Sandbox-20232a)
 ![MCP](https://img.shields.io/badge/MCP-integrações-333333)
 
-O **Nexus Bank AI** é um assistente financeiro inteligente para consultar contas, saldos, transações e padrões financeiros em uma interface moderna. A entrega usa dados fictícios e foi desenvolvida por **John Vanny Gimenes** para o desafio final da DIO. [Repositório no GitHub](https://github.com/byjohwgimenes-bit/nexus-pocket-compass)
+O **Nexus Bank AI** é um assistente financeiro inteligente para consultar contas, saldos, transações e padrões financeiros em uma interface moderna. A entrega usa dados fictícios e foi desenvolvida por **John Vanny Gimenes** para o desafio final da DIO. [Repositório no GitHub](https://github.com/byjohwgimenes-bit/nexus-pocket-compass) · **[Acessar aplicativo publicado](https://nexus-pocket-compass.lovable.app)**
 
 [Dados e resultados](#origem-e-tratamento-dos-dados) · [Modos do aplicativo](#desenvolvimento-e-funcionalidades) · [Execução local](#execução-local) · [Testes](#testes-e-validação) · [Evidências](#evidências-do-projeto)
 
@@ -157,7 +157,7 @@ bun run dev
 Abra o endereço local exibido pelo Vite. Os modos importado e demonstração usam os dados locais e dispensam credenciais Plaid ou configuração MCP.
 
 ```sh
-bun run test --maxWorkers=2
+node node_modules/vitest/vitest.mjs run --maxWorkers=2
 bunx --no-install tsc --noEmit
 bun run build
 ```
@@ -170,10 +170,10 @@ Para configurar a consulta online, use o ambiente de autenticação Supabase do 
 
 | Verificação | Resultado |
 | --- | --- |
-| Vitest | **17 testes aprovados** em três arquivos. |
+| Vitest | **29 testes aprovados**, incluindo regressões de logout e configuração pública de produção. |
 | TypeScript | Verificação concluída com `tsc --noEmit`. |
-| Build de produção | Concluído com avisos sobre resolução de caminhos, API depreciada do TanStack e tamanho de bundle. |
-| Dashboard | Validação manual reportada para o modo importado. |
+| Build de produção | Concluído em ambiente isolado, sem `.env` nem variáveis Supabase, Plaid ou MCP; a rota `/` retornou HTTP 200 e renderizou o dashboard. |
+| Dashboard | Validação manual reportada para o modo importado, inclusive após a republicação no Lovable. |
 | Assistente financeiro | Validação manual reportada para consultas de saldos, transações e padrões financeiros. |
 | Consulta online autenticada | Validação ponta a ponta pendente. |
 
@@ -281,13 +281,16 @@ Registro da interface conversacional do aplicativo em uma consulta sobre a amost
 <details>
 <summary>10. Testes automatizados</summary>
 
-Registro da execução da suíte de testes com Vitest.
+Registro de uma execução anterior da suíte de testes com Vitest. A validação final reportada alcançou 29 testes aprovados.
 
 ![Resultado da execução dos testes automatizados no Vitest](evidencias/10-testes-automatizados.png)
 
 </details>
 
 ## Segurança e privacidade
+
+- A configuração pública de produção em `src/integrations/supabase/public-config.json` contém somente a URL HTTPS e a chave publicável do Supabase. O `.env` permanece ignorado.
+- O logout limpa os dados financeiros online e invalida respostas pendentes da sessão anterior. Os modos locais permanecem disponíveis mesmo quando a integração online está indisponível.
 
 - A base é fictícia. Os JSON mantêm identificadores locais e excluem credenciais e tokens.
 - A consulta online exige autenticação e correspondência exata com `PLAID_ALLOWED_USER_ID`. As credenciais e o token da Plaid permanecem no servidor.
@@ -307,7 +310,7 @@ Registro da execução da suíte de testes com Vitest.
 
 | Campo | Informação |
 | --- | --- |
-| Aplicativo oficial | Publicação pendente. Endereço a incluir após a publicação. |
+| Aplicativo oficial | [https://nexus-pocket-compass.lovable.app](https://nexus-pocket-compass.lovable.app) — publicado no Lovable, com acesso confirmado pelo autor. |
 | Autor | John Vanny Gimenes |
 | Contexto | Projeto educacional desenvolvido para o desafio final da DIO. |
 | Código-fonte | [Nexus Bank AI no GitHub](https://github.com/byjohwgimenes-bit/nexus-pocket-compass) |
