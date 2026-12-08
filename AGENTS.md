@@ -34,3 +34,4 @@ use the editor.
 - Financial replies use deterministic read-only tools and preserve original currency and period; unsupported requests fail explicitly rather than inventing facts.
 - Server-only Plaid queries require authenticated caller identity plus an exact configured owner match; tokens never enter client code.
 - MCP is a remote diagnostic client, not an authored server; protocol tests never imply a completed financial mapping.
+- Normalize the generated Cloud client's two public environment bracket reads at build time to match platform dot-key defines; this preserves generated files and prevents missing browser configuration in production.

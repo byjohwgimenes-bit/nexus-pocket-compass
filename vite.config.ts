@@ -8,8 +8,21 @@
 // hosting already compresses at the edge.
 // You can pass additional config via defineConfig({ vite: { ... }, etc... }) if needed.
 import { defineConfig } from "@lovable.dev/vite-tanstack-config";
+import { normalizePublicCloudEnv } from "./build-config/public-env";
 
 export default defineConfig({
+  vite: {
+    plugins: [{
+      name: "nexus-public-cloud-env-reads",
+      enforce: "pre",
+      apply: "build",
+      transform(code, id) {
+        if (!id.split("?")[0]?.endsWith("/src/integrations/supabase/client.ts")) return;
+        const transformed = normalizePublicCloudEnv(code);
+        return transformed === code ? undefined : { code: transformed, map: null };
+      },
+    }],
+  },
   tanstackStart: {
     // Redirect TanStack Start's bundled server entry to src/server.ts (our SSR error wrapper).
     // nitro/vite builds from this
